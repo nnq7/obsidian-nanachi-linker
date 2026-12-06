@@ -1,0 +1,10 @@
+{
+  "id": "nanachi-linker",
+  "name": "Nanachi Linker",
+  "version": "0.0.1",
+  "minAppVersion": "1.5.7",
+  "description": "把笔记里的关键词链接交给本地 nanachi player：点一下就能播放对应视频并跳到指定时间点，同一视频已在播时直接跳转，还能把某一刻的画面截成图片插进笔记。",
+  "author": "nnq7",
+  "authorUrl": "https://github.com/nnq7",
+  "isDesktopOnly": true
+}

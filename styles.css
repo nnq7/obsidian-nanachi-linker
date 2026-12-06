@@ -1,0 +1,68 @@
+/* 实时预览 & 阅读模式共用的链接样式 */
+.nanachi-linker-link,
+.nanachi-linker-time {
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.nanachi-linker-link {
+    color: var(--link-color);
+    text-decoration: none;
+    padding: 0 2px;
+    font-variant-numeric: tabular-nums;
+    user-select: none;
+}
+
+/* 一个关键词挂多个时间点时，每个时间点是独立可点的小链接，给它自己的 hover 反馈 */
+.nanachi-linker-time {
+    padding: 0 1px;
+}
+
+.nanachi-linker-link:hover,
+.nanachi-linker-time:hover {
+    color: var(--link-color-hover);
+    background-color: var(--background-modifier-hover);
+    text-decoration: underline;
+}
+
+.nanachi-linker-link:active,
+.nanachi-linker-time:active {
+    background-color: var(--background-modifier-active-hover);
+}
+
+/* 命中多个视频时的常驻提示：逐个列出视频名称，长标题要能折行、能选中复制 */
+.nanachi-linker-notice-list {
+    margin-top: 6px;
+    font-family: var(--font-monospace);
+    font-size: var(--font-ui-smaller);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    user-select: text;
+}
+
+.nanachi-linker-notice-list > div + div {
+    margin-top: 4px;
+}
+
+.nanachi-linker-notice-tip {
+    margin-top: 6px;
+    font-size: var(--font-ui-smaller);
+    opacity: 0.7;
+}
+
+/* 设置面板底部的「高级选项」折叠块：默认收起（<details> 不带 open 属性）。
+   summary 做成接近小标题的手感 —— 看得出能展开，又不抢上面那些设置项的注意力。 */
+.nanachi-linker-advanced > summary {
+    cursor: pointer;
+    user-select: none;
+    padding: 12px 0 4px;
+    font-size: var(--font-ui-medium);
+    font-weight: var(--font-semibold);
+    color: var(--text-muted);
+}
+
+.nanachi-linker-advanced > summary:hover,
+.nanachi-linker-advanced[open] > summary {
+    color: var(--text-normal);
+}
